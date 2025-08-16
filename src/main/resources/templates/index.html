@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Conversor de Monedas</title>
+</head>
+<body>
+    <h1>Conversor de Monedas</h1>
+    <form method="get" action="/">
+        <input type="text" name="monto" placeholder="Monto">
+        <input type="text" name="moneda" placeholder="Moneda">
+        <button type="submit">Convertir</button>
+    </form>
+    <p th:text="${resultado}"></p>
+</body>
+</html>
